@@ -202,4 +202,5 @@ If you find the project interesting, consider giving the repository a ⭐ Star o
 Your support helps bring more visibility to an independent AI project and encourages continued development.
 
 ---
+Sorry but STRATOS is closed source application ( you can use it but devloper doesnt want to share code)
 
