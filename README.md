@@ -109,13 +109,7 @@ The architecture is evolving as development progresses.
 
 ## 📸 Screenshots & Demonstrations
 
-See STRATOS in action.
-
-Add genuine application screenshots and demonstration videos here.
-
-| STRATOS Interface        | Mac Automation            |
-| ------------------------ | ------------------------- |
-| Add interface screenshot | Add automation screenshot |
+it is added see the interface 
 
 ## 🗺️ Development Roadmap
 
