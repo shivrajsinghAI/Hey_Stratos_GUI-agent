@@ -128,7 +128,7 @@ Add genuine application screenshots and demonstration videos here.
 - Voice interaction development.
 - Ongoing testing and improvements.
 
-### Next — STRATOS V22
+### Next — STRATOS V2
 
 - Further NEXUS brain development.
 - Improved task planning and execution.
